@@ -10,7 +10,6 @@ aaditya-portfolio/
 ├── style.css                           # All styling (CSS variables, Grid, Flexbox, responsive rules)
 ├── blog/                               # Static HTML pages for articles
 │   ├── deterministic-langgraph-swarms.html
-│   ├── zero-trust-recruitment-rag.html
 │   └── first-year-cse-mindset.html
 └── README.md
 ```
