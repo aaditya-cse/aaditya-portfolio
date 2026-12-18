@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avoiding LLM Math Hallucinations in Multi-Agent BI Swarms — Aaditya Shukla</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="../index.html" class="logo">
+        <span class="logo-badge">AS</span>
+        <span>Aaditya Shukla</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#writing">Writing</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-container">
+    <a href="../index.html#writing" class="back-link">← Back to Portfolio</a>
+
+    <div class="blog-meta">
+      <span class="blog-tag">AI Agents</span>
+      <span>Dec 2026 • 4 min read</span>
+    </div>
+
+    <h1 class="article-title">
+      Avoiding LLM Math Hallucinations in Multi-Agent BI Swarms
+    </h1>
+
+    <div class="article-body">
+      <p>
+        When building analytics workflows with large language models, one of the
+        earliest failure modes is arithmetic hallucination: an LLM summarizing a
+        revenue table often invents percentages or miscalculates totals.
+      </p>
+      <p>
+        In AgentOps BI Studio, the key architectural lesson is separating
+        deterministic computation from language synthesis. Pure NumPy and Python
+        handle data hygiene scoring, clustering, and unit-economics calculations
+        inside a restricted AST sandbox.
+      </p>
+      <p>
+        Once verified numbers are produced, the agent swarm formats insights and
+        recommendations around grounded metrics rather than raw
+        guesswork—resulting in fast, testable, and reproducible outputs.
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Aaditya Shukla. Built with pure HTML &amp; CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
